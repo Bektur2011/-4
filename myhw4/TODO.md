@@ -1,0 +1,2 @@
+- [x] Edit App.jsx to fix import case and subtract condition
+- [x] Run npm run dev to test the project
